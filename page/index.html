@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- SPDX-License-Identifier: GPL-3.0-only -->
-<!-- The RetCon tracker: write, open, play and save RetCon songs (.rsng) in
+<!-- The Minoarc tracker: write, open, play and save Minoarc songs (.rsng) in
      the browser. `npm run build` (scripts/build.mjs) builds it into one self-contained file,
      dist/index.html, with the song library (src/), the audio worklet, the
      General MIDI bank and the WebAssembly engine (engine/player.wasm) inlined,
@@ -9,7 +9,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RetCon tracker</title>
+<title>Minoarc tracker</title>
 <style>
   :root {
     --bg: #0c0e1a; --panel: #141930; --panel2: #1b2140; --text: #e8ebf6; --dim: #98a0bd; --faint: #4c5478;
@@ -130,7 +130,7 @@
 </head>
 <body>
 <header>
-  <h1>RetCon tracker</h1>
+  <h1>Minoarc tracker</h1>
   <button id="new">New</button>
   <button id="open">Open…</button>
   <input type="file" id="file" accept=".rsng,.mod,.s3m,.xm,.it,.mid,.midi,.sid" class="sr">
@@ -1004,10 +1004,10 @@ function setSong(s, name, handle) {
   Object.assign(cur, { order: 0, row: 0, ch: 0, col: 0, inst: 0 });
   undo = []; dirty = false; instDirty = true;
   chased = {}; R.chase(song, chased);     // every position's start, worked out now
-  document.title = `${song.name || name} · RetCon tracker`;
+  document.title = `${song.name || name} · Minoarc tracker`;
   renderAll();
 }
-// A RetCon song, or a song of another kind converted on opening (a
+// A Minoarc song, or a song of another kind converted on opening (a
 // ProTracker module, a Standard MIDI File); a converted one is saved as a
 // new .rsng, never over the file it came from.
 async function openBuffer(buf, name, handle) {
@@ -1036,7 +1036,7 @@ async function openFile() {
   if (dirty && !confirm('Discard the unsaved changes?')) return;
   if (window.showOpenFilePicker) {
     try {
-      const [h] = await showOpenFilePicker({ types: [{ description: 'RetCon song, module (MOD, S3M, XM, IT), MIDI file or SID tune', accept: { 'application/octet-stream': ['.rsng', '.mod', '.s3m', '.xm', '.it', '.mid', '.midi', '.sid'] } }] });
+      const [h] = await showOpenFilePicker({ types: [{ description: 'Minoarc song, module (MOD, S3M, XM, IT), MIDI file or SID tune', accept: { 'application/octet-stream': ['.rsng', '.mod', '.s3m', '.xm', '.it', '.mid', '.midi', '.sid'] } }] });
       const f = await h.getFile();
       return openBuffer(await f.arrayBuffer(), f.name, h);
     } catch (e) { if (e.name === 'AbortError') return; }
@@ -1052,7 +1052,7 @@ async function save(as) {
       const w = await fileHandle.createWritable(); await w.write(bytes); await w.close();
     } else if (window.showSaveFilePicker) {
       fileHandle = await showSaveFilePicker({ suggestedName: fileHandle ? fileName : name,
-        types: [{ description: 'RetCon song', accept: { 'application/octet-stream': ['.rsng'] } }] });
+        types: [{ description: 'Minoarc song', accept: { 'application/octet-stream': ['.rsng'] } }] });
       fileName = fileHandle.name;
       const w = await fileHandle.createWritable(); await w.write(bytes); await w.close();
     } else {

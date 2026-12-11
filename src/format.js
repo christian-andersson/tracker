@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// The song commands, the chunk container (the RetCon chunk container), the
+// The song commands, the chunk container (the Minoarc chunk container), the
 // Instrument layout and its fields, and names for notes and commands.
 
 // ---------------------------------------------------------------- the song commands
@@ -49,7 +49,7 @@ export const td = new TextDecoder(), te = new TextEncoder();
 
 export function readContainer(buf, magic) {
   const b = new Uint8Array(buf), dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
-  if (b.length < 16 || td.decode(b.subarray(0, 4)) !== magic) throw new Error('not a RetCon song file');
+  if (b.length < 16 || td.decode(b.subarray(0, 4)) !== magic) throw new Error('not a Minoarc song file');
   if (dv.getUint16(4, true) !== 1) throw new Error('unknown container version');
   const headerSize = dv.getUint32(8, true);
   if (headerSize < 16 || headerSize % 4 || headerSize > b.length) throw new Error('damaged container');

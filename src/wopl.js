@@ -6,10 +6,10 @@ import { INSTRUMENT_SIZE } from './format.js';
 // ---------------------------------------------------------------- General MIDI instruments (WOPL banks)
 
 // An OPL (YMF262) instrument bank in WOPL format (libADLMIDI, OPL3 Bank
-// Editor) as RetCon instruments: its 128 melodic programs (bank 0) and its
+// Editor) as Minoarc instruments: its 128 melodic programs (bank 0) and its
 // drum kit (percussion bank 0). The tracker and the MIDI converter
 // (converters/midi2rsng.js) use DMXOPL3,
-// banks/dmxopl3/. How an OPL voice becomes a RetCon instrument (the
+// banks/dmxopl3/. How an OPL voice becomes a Minoarc instrument (the
 // scales of synth.c):
 //   - wave select 0-7: sine, half, abs, quarter ("pulse"), alternating and
 //     camel sine, square (a pulse of width 32768), and the derived square

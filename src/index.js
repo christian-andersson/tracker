@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// RetCon songs: the library of the web tracker and the converters (page/index.html): the chunk container
-// (the RetCon chunk container), and a tracker song (patterns, an order list,
-// instruments) compiled to and read back from a .rsng (the RetCon song format,
-// the song section of RetCon's console_sys.h).
+// Minoarc songs: the library of the web tracker and the converters (page/index.html): the chunk container
+// (the Minoarc chunk container), and a tracker song (patterns, an order list,
+// instruments) compiled to and read back from a .rsng (the Minoarc song format,
+// the song section of Minoarc's console_sys.h).
 //
 // A tracker song is written in a fixed shape: every pattern of every
 // channel is one phrase (rows of commands and waits, then CH_RETURN), and

@@ -1,13 +1,13 @@
-# RetCon tracker
+# Minoarc tracker
 
-A pattern tracker for RetCon songs (`.rsng`) that runs in the browser: write,
+A pattern tracker for Minoarc songs (`.rsng`) that runs in the browser: write,
 open, play and save songs, and open MIDI files, tracker modules (MOD, S3M,
 XM, IT) and C64 SID tunes, converted on opening. Files are read in the browser and never
 uploaded.
 
 **Live:** https://christian-andersson.github.io/tracker/
 
-The page runs the RetCon console's own audio engine (its built-in audio
+The page runs the Minoarc console's own audio engine (its built-in audio
 driver, synth and song player, and its stereo mixer) as WebAssembly
 (`engine/player.wasm`), so songs sound as they do on the console. Served over
 http the engine runs in an `AudioWorklet` (`page/player-worklet.js`); opened from
@@ -50,7 +50,7 @@ top-level declarations, and top-level names unique across `src/`.
   waits, then `CH_RETURN`), and each channel's stream calls them in the order
   list's order, with `CH_LOOP` / `CH_LOOP_END` around the part that loops.
   Every player plays it like any other song.
-- **`xTRK`** is the tracker's private chunk (in the RetCon chunk container, tags
+- **`xTRK`** is the tracker's private chunk (in the Minoarc chunk container, tags
   starting with `x` are private, and readers skip them). It holds what the
   song data cannot: ticks per row, rows per beat, each pattern's rows and
   name, the order list, the loop position and the instruments' names, as
@@ -196,7 +196,7 @@ Pages (`.github/workflows/pages.yml`). Pull requests run the tests only.
 
 - **The tracker, the library, the converters and the tests:** GPL-3.0-only
   (`LICENSE`).
-- **`engine/player.wasm`:** a prebuilt binary of the RetCon audio engine,
+- **`engine/player.wasm`:** a prebuilt binary of the Minoarc audio engine,
   under its own terms (`engine/NOTICE.md`); its source is not published,
   and the GPL does not cover it.
 - **`banks/dmxopl3/`:** DMXOPL3 by Shannon Freeman, MIT
