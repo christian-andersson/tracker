@@ -1,7 +1,7 @@
 # Martin Galway's C64 music
 
 Music by Martin Galway from his Commodore 64 games (Wizball, Arkanoid, Game
-Over, Green Beret and Rambo, 1985 to 1987), as RetCon songs. The tests open,
+Over, Green Beret and Rambo, 1985 to 1987), as Minoarc songs. The tests open,
 write and read back every one of them.
 
 Copyright Martin Galway, licensed under the GNU General Public License,

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // SPDX-License-Identifier: GPL-3.0-only
-// Convert a C64 SID tune (.sid, PSID or RSID) into a RetCon song (.rsng, the
-// RetCon song format), with the same code the web tracker opens SID tunes
+// Convert a C64 SID tune (.sid, PSID or RSID) into a Minoarc song (.rsng, the
+// Minoarc song format), with the same code the web tracker opens SID tunes
 // with (src/sid.js, src/c64.js):
 //
 //     node converters/sid2rsng.js tune.sid [-o tune.rsng] [--song N] [--seconds S] [--exact]

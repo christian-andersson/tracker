@@ -425,7 +425,7 @@ export function readSong(buf, options = {}) {
   const s = get('SONG');
   if (!s || s.length < 28) throw new Error('no SONG chunk');
   const dv = new DataView(s.buffer, s.byteOffset, s.byteLength);
-  if (dv.getUint32(0, true) !== SONG_MAGIC || dv.getUint16(4, true) !== SONG_VERSION) throw new Error('SONG is not a RetCon song');
+  if (dv.getUint32(0, true) !== SONG_MAGIC || dv.getUint16(4, true) !== SONG_VERSION) throw new Error('SONG is not a Minoarc song');
   const n = Math.max(1, Math.min(16, s[9]));
   const inst = get('INST') || new Uint8Array(0);
   if (inst.length % INSTRUMENT_SIZE) throw new Error('bad INST chunk');

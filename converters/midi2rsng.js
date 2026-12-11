@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // SPDX-License-Identifier: GPL-3.0-only
-// Convert a Standard MIDI File (.mid, type 0 or 1) into a RetCon song
-// (.rsng, the RetCon song format), with the same code the web tracker opens
+// Convert a Standard MIDI File (.mid, type 0 or 1) into a Minoarc song
+// (.rsng, the Minoarc song format), with the same code the web tracker opens
 // MIDI files with (src/midi.js):
 //
 //     node converters/midi2rsng.js tune.mid [-o tune.rsng] [--name TEXT] [--auth TEXT]

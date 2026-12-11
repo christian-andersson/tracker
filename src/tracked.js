@@ -449,7 +449,7 @@ const tmRate = (m, s) => tmFreq(m, tmPeriod(m, s, 60));   // the sample's rate a
 
 // ---------------------------------------------------------------- instruments
 
-// One RetCon instrument and wave per module sample: it plays on its fourth
+// One Minoarc instrument and wave per module sample: it plays on its fourth
 // operator, without smoothing. With `env`, an XM instrument's volume
 // envelope is fitted to the operator's attack, decay, sustain and release
 // (best effort); exact import plays the envelope as volume commands.
@@ -480,7 +480,7 @@ function tmInstruments(m, song, fit) {
   });
 }
 
-// the sample (RetCon instrument) a module instrument plays for a note
+// the sample (Minoarc instrument) a module instrument plays for a note
 function tmSampleFor(m, inst, midi) {
   const ins = m.instruments[inst - 1];
   if (!ins) return -1;

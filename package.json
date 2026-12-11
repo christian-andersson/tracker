@@ -1,7 +1,7 @@
 {
-  "name": "retcon-tracker",
+  "name": "minoarc-tracker",
   "private": true,
-  "description": "The RetCon tracker: write, open, play and save RetCon songs in the browser, with MIDI and tracker-module converters",
+  "description": "The Minoarc tracker: write, open, play and save Minoarc songs in the browser, with MIDI and tracker-module converters",
   "license": "GPL-3.0-only",
   "type": "module",
   "engines": { "node": ">=24.22.1" },
